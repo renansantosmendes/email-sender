@@ -1,5 +1,7 @@
 # email-sender
 
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![uvicorn](https://img.shields.io/badge/uvicorn-0.30-499848) ![pytest](https://img.shields.io/badge/pytest-9.1.1-0A9EDC?logo=pytest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-deploy-000000?logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white)
+
 Envia emails com a API do [Resend](https://resend.com). Pode ser usado pela linha de comando ou como uma API HTTP, que só aceita usuários autenticados pelo [auth_service](../auth_service).
 
 ## Configuração
@@ -74,3 +76,11 @@ uv run pytest
 ```
 
 Os testes não falam com o Resend nem com o auth_service: a chave pública e o envio são substituídos por dublês.
+
+## Architecture overview
+
+```mermaid
+flowchart LR
+    repo["email-sender"]
+    repo --> d0["tests/"]
+```
